@@ -1,0 +1,3 @@
+image_path,image_id,day,label,annotator,timestamp
+data/images/emb_0001_d2.jpg,emb_0001,2,4cells,ExpertA,
+data/images/emb_0001_d3.jpg,emb_0001,3,8cells,ExpertA,
